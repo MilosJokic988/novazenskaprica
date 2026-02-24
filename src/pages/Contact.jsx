@@ -46,12 +46,7 @@ const Contact = () => {
         </p>
       </div>
 
-      <button 
-        className="schedule-button" 
-        onClick={() => navigate("/booking")}
-      >
-        Закажи термин
-      </button>
+      
     </div>
   );
 };

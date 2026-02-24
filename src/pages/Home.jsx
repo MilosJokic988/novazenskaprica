@@ -26,7 +26,7 @@ const Home = () => {
       {/* Razbacane slike */}
       <img src="/images/style1.jpg" alt="Salon 1" className="scattered-img img1" />
       <img src="/images/style2.jpg" alt="Salon 2" className="scattered-img img2" />
-      <img src="/images/style3.jpg" alt="Salon 3" className="scattered-img img3" />
+      
 
       {/* Footer */}
       <footer className="home-footer">
